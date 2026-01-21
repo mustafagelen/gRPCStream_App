@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="grpcClient/grpcClient.csproj" />
+  <Project Path="grpcServer/grpcServer.csproj" />
+</Solution>
